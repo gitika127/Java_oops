@@ -13,5 +13,11 @@ public class exp1 {
 	catch(ArithmeticException e) {
 		System.out.println("error!!");
 	}
+		catch(ArrayIndexOutOfBoundsException e){
+			System.out.println(e);
+		}
+		finally {
+			System.out.println("End of program");
+		}
 }
 }
